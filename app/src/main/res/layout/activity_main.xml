@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:gravity="center"
+    android:background="#1C1C1E">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gamer Trivia"
+        android:textColor="#FFFFFF"
+        android:textSize="42sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="48dp"/>
+
+    <EditText
+        android:id="@+id/etNombreJugador"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:hint="Ingresa tu nombre..."
+        android:background="@drawable/bg_tarjeta_oscura"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#8E8E93"
+        android:paddingHorizontal="20dp"
+        android:layout_marginBottom="32dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnEmpezar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Empezar Juego"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        app:backgroundTint="#007AFF"
+        app:cornerRadius="12dp"
+        android:layout_marginBottom="16dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnPuntajes"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Top 5 Puntuaciones"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        app:backgroundTint="#FF9500"
+        app:cornerRadius="12dp"
+        android:layout_marginBottom="16dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnDesarrolladores"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Desarrolladores"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        app:backgroundTint="#34C759"
+        app:cornerRadius="12dp"/>
+</LinearLayout>
